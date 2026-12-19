@@ -1,0 +1,24 @@
+# GuardAI — DIO Agent Especializado em Cibersegurança
+
+Este projeto é uma evolução do **DIO Agent** transformado em um mentor de cibersegurança defensiva e análise de vulnerabilidades, desenvolvido como parte do desafio **GuardAI**.
+
+Em vez de entregar respostas ou comandos prontos imediatamente, o agente agora entende o contexto do ambiente, avalia **impacto, probabilidade e severidade**, explica o risco com base nos fundamentos de segurança e orienta a correção de forma educativa.
+
+---
+
+## 🎯 Especialização e Objetivo
+
+O agente foi especializado para atuar em **AppSec e análise defensiva de vulnerabilidades** apenas por meio de arquivos Markdown (sem treinamento de modelo), permitindo que estudantes pratiquem o raciocínio de um profissional de segurança antes de agir.
+
+## 📂 Arquivos Criados e Alterados
+
+* `skills/vulnerability-analysis/SKILL.md`: roteiro defensivo (com `name` e `description`) que guia o agente em 5 etapas: contexto, identificação da falha/ameaça, avaliação de risco, mitigação e prevenção.
+* `skills/vulnerability-analysis/README.md`: documentação da skill voltada para leitura humana.
+* `agent/knowledge/security-basics.md`: base de conhecimento com os conceitos de vulnerabilidade, ameaça, risco, tríade CIA (Confidencialidade, Integridade e Disponibilidade), severidade e boas práticas defensivas.
+* `agent/persona.md`: ajuste na persona para reforçar a postura defensiva e exigir perguntas de contexto antes de sugerir comandos.
+* `AGENTS.md`: atualização da base de conhecimento e inclusão da nova skill na tabela principal de skills.
+* `app.py`: arquivo de laboratório usado para testar a detecção de SQL Injection e validar a correção.
+
+## 🚀 Melhoria Implementada
+
+* [Descreva aqui a melhoria que você escolheu — por exemplo: "Padronizei o formato de saída da análise com Impacto, Probabilidade, Severidade e MITRE ATT&CK" ou "Apliquei defesa em profundidade no app.py com consulta parametrizada, hash PBKDF2-HMAC-SHA256 com salt e comparação em tempo constante (`hmac.compare_digest`)."
